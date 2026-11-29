@@ -2,7 +2,7 @@
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/alertmanager/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/alertmanager/actions/workflows/rpm-build.yml)
 
-Alertmanager RPM builds for EL8,EL9 and EL10
+Alertmanager RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 

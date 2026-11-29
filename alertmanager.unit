@@ -1,7 +1,7 @@
 # -*- mode: conf -*-
 
 [Unit]
-Description=Prometheus Alertmanager.
+Description=Prometheus Alertmanager handles alerts sent by client applications
 Documentation=https://github.com/prometheus/alertmanager
 After=network.target
 
